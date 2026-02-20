@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import Watch from './components/Watch/Watch'
+import Header from './components/Header/Header'
+import Bottles from './components/Bottles/Bottles'
 
 function App() {
   
@@ -18,6 +20,11 @@ function App() {
       {
         watches.map (watch => <Watch key={watch.id} watch = {watch}></Watch>)
       }
+      <hr />
+
+      <Header></Header>
+      <Bottles></Bottles>
+
     </>
   )
 }
