@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Apple Watch Series 9",
+    "price": 399
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy Watch 6",
+    "price": 299
+  },
+  {
+    "id": 3,
+    "name": "Xiaomi Mi Watch",
+    "price": 149
+  },
+  {
+    "id": 4,
+    "name": "Amazfit GTR 4",
+    "price": 199
+  },
+  {
+    "id": 5,
+    "name": "Huawei Watch GT 4",
+    "price": 249
+  }
+]
