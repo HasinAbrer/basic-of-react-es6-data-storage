@@ -1,9 +1,8 @@
 import React from 'react';
 import './Bottle.css'
 
-const Bottle = ({bottle}) => {
-    console.log(bottle)
-
+const Bottle = ({bottle, handleAddToCart}) => {
+    
     const {name, img, price} = bottle
 
     return (
@@ -11,6 +10,7 @@ const Bottle = ({bottle}) => {
             <h4>Bottle: {name}</h4>
             <img src={img} alt="" />
             <p>Price: ${price}</p>
+            <button onClick={() => handleAddToCart (bottle)} >Purchase</button>
         </div>
     );
 };
