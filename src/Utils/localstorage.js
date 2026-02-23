@@ -18,4 +18,4 @@ const addToLocalStorage = id => {
     saveCartToLocalStorage(cart)
 }
 
-export {addToLocalStorage}
+export {addToLocalStorage, getStoredCart}
